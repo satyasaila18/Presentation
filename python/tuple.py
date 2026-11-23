@@ -17,4 +17,6 @@ c=b.append(6)
 print(b)
 print(c)
 
+
+#lambda function
 print((lambda x:(lambda y:x**y)(3))(2))
